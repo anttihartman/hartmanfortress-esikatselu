@@ -10,9 +10,10 @@
   <link rel="icon" type="image/png" href="./images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/styles.css?v=1">
-  <script src="./js/main.js?v=1" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css?v=2">
+  <script src="./js/main.js?v=2" defer></script>
+  <script src="./js/contact.js?v=2" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Siirry pääsisältöön</a>
@@ -23,38 +24,33 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="./index.html" class="brand" aria-label="Hartman Fortress Oy — Etusivu">
+      <a href="#etusivu" class="brand" aria-label="Hartman Fortress Oy — Etusivu">
         <picture>
           <source srcset="./images/logo-fortress-light.png" media="(prefers-color-scheme: dark)">
           <img src="./images/logo-fortress-dark.png" alt="Hartman Fortress" class="brand__logo" width="640" height="456">
         </picture>
-        <span class="brand__meta">
-          <span class="brand__name">Hartman Fortress</span>
-          <span class="brand__sub">Sijoitusyhtiö</span>
-        </span>
       </a>
 
       <nav class="site-nav" aria-label="Päävalikko">
         <ul>
-          <li><a href="./index.html" aria-current="page">Etusivu</a></li>
-          <li><a href="./sijoitusfilosofia.html">Sijoitusfilosofia</a></li>
-          <li><a href="./sijoituskohteet.html">Sijoituskohteet</a></li>
-          <li><a href="./tiimi.html">Tiimi</a></li>
-          <li><a href="./yhteystiedot.html">Yhteystiedot</a></li>
+          <li><a href="#yritys">Yritys</a></li>
+          <li><a href="#sijoituskohteet">Sijoituskohteet</a></li>
+          <li><a href="#tiimi">Tiimi</a></li>
+          <li><a href="#yhteystiedot">Yhteystiedot</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Kielivalinta">
           <span class="is-active" aria-current="true">FI</span>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
           <a href="./en/index.html" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
         </div>
-        <a href="./yhteystiedot.html" class="btn btn--primary btn--sm header-cta">Ota yhteyttä</a>
         <button id="drawer-open" type="button" class="menu-trigger" aria-expanded="false" aria-controls="nav-drawer">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
           </svg>
           Valikko
         </button>
@@ -66,29 +62,26 @@
     <div class="Drawer-scroller">
       <nav class="Drawer-sheet" aria-label="Mobiilivalikko">
         <div class="Drawer-head">
-          <a href="./index.html" class="Drawer-brand">
-            <img src="./images/logo-fortress-light.png" alt="Hartman Fortress" width="640" height="456">
-            <span class="Drawer-title">Hartman Fortress</span>
-          </a>
+          <img src="./images/logo-fortress-light.png" alt="Hartman Fortress" width="640" height="456">
           <button id="drawer-close" type="button" class="Drawer-close" aria-label="Sulje valikko" autofocus>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
           </button>
         </div>
         <ul class="Drawer-nav">
-          <li><a href="./index.html" aria-current="page">Etusivu</a></li>
-          <li><a href="./sijoitusfilosofia.html">Sijoitusfilosofia</a></li>
-          <li><a href="./sijoituskohteet.html">Sijoituskohteet</a></li>
-          <li><a href="./tiimi.html">Tiimi</a></li>
-          <li><a href="./yhteystiedot.html">Yhteystiedot</a></li>
+          <li><a href="#etusivu">Etusivu</a></li>
+          <li><a href="#yritys">Yritys</a></li>
+          <li><a href="#sijoituskohteet">Sijoituskohteet</a></li>
+          <li><a href="#tiimi">Tiimi</a></li>
+          <li><a href="#yhteystiedot">Yhteystiedot</a></li>
           <li><a href="./tietosuojaseloste.html">Tietosuojaseloste</a></li>
         </ul>
         <div class="Drawer-foot">
           <div class="Drawer-lang" role="group" aria-label="Kielivalinta">
-            <span class="is-active" aria-current="true">Suomi (FI)</span>
-            <a href="./en/index.html" lang="en" hreflang="en">English (EN)</a>
+            <span class="is-active" aria-current="true">FI</span>
+            <a href="./en/index.html" lang="en" hreflang="en">EN</a>
           </div>
           <span>Aurinkolantie 5 A 5, 15560 Nastola</span>
           <a href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a>
@@ -99,232 +92,621 @@
   </dialog>
 
   <main id="main-content">
-    <!-- ARCHITECTURAL SPLIT HERO (BRIGHT & UNOBSCURED PHOTO ON MOBILE + DESKTOP) -->
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <span class="eyebrow">Hartman Fortress Oy · Rakentaen kestävää tulevaisuutta</span>
-          <h1>Luottamuksen linnake – kasvun kiihdyttäjä</h1>
+    <!-- 1. MONUMENTAL MINIMALIST HERO + BRIGHT UNOBSCURED MONOCHROME STONE WALL -->
+    <section class="hero" id="etusivu">
+      <div class="container">
+        <div class="hero__intro">
+          <span class="kicker">Hartman Fortress Oy · Sijoitusyhtiö</span>
+          <h1>Rakentaen kestävää tulevaisuutta</h1>
+          <p class="hero__tagline">Luottamuksen linnake – kasvun kiihdyttäjä</p>
           <p class="lead hero__lead">
-            Hartman Fortress on suomalainen sijoitusyhtiö, joka sitoutuu rakentamaan kestävää tulevaisuutta
-            yhdessä kanssasijoittajien ja yritysten toimivan johdon kanssa. Menestykselliset sijoitukset
-            perustuvat vankkaan luottamukseen, strategiseen suunnitteluun ja huolelliseen toteutukseen.
+            Hartman Fortress on suomalainen sijoitusyhtiö, joka sitoutuu rakentamaan kestävää
+            tulevaisuutta yhdessä kanssasijoittajien ja yritysten toimivan johdon kanssa.
           </p>
           <div class="btn-group">
-            <a href="./sijoituskohteet.html" class="btn btn--primary">Tutustu sijoituskohteisiin</a>
-            <a href="./sijoitusfilosofia.html" class="btn btn--secondary">Sijoitusfilosofia</a>
+            <a href="#sijoituskohteet" class="btn">Sijoituskohteet</a>
+            <a href="#yhteystiedot" class="btn btn--ghost">Ota yhteyttä</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container--wide">
+        <figure class="hero__plate">
+          <img src="./images/fortress-stone-wall.jpg"
+               alt="Mustavalkoinen kuva järeästä luonnonkivistä muuratusta kivimuurista ja puupenkistä puiden välissä"
+               fetchpriority="high"
+               width="1500"
+               height="1000">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. YRITYS & SIJOITUSFILOSOFIA (ARCHITECTURAL STONE BAND) -->
+    <section class="band band--stone" id="yritys">
+      <div class="container">
+        <div class="editorial-grid">
+          <div class="editorial-story reveal">
+            <span class="kicker">Yritys &amp; sijoitusfilosofia</span>
+            <h2>Vankka luottamus, harkittu strategia ja huolellinen toteutus</h2>
+            <p class="lead">
+              Ymmärrämme, että menestykselliset sijoitukset perustuvat vankkaan luottamukseen,
+              strategiseen suunnitteluun ja huolelliseen toteutukseen. Sijoitamme laajasti kiinteistöihin,
+              listaamattomiin osakkeisiin sekä kansainvälisille osakemarkkinoille, mikä mahdollistaa
+              monipuolisen ja tasapainoisen sijoitussalkun.
+            </p>
+
+            <h3>Rohkeasti tekoihin, tavoitteena menestys</h3>
+            <p>
+              Hartman Fortress tukee listaamattomia yhtiöitä tarjoamalla mm. strategista suunnittelua,
+              neuvontaa yrityskaupoissa ja rahoituksessa sekä osallistumalla hallitustyöskentelyyn.
+              Tavoitteemme on olla pitkäjänteinen ja luotettava kumppani, joka tuo lisäarvoa yritysten
+              keskeisiin kasvun ja kehityksen vaiheisiin. Hyödynnämme kokemustamme ja
+              asiantuntemustamme auttaaksemme kohdeyhtiöitämme rakentamaan kestävää menestystä ja
+              pitkäaikaista arvoa.
+            </p>
+
+            <ol class="ledger" aria-label="Sijoitustoiminnan painopisteet">
+              <li>
+                <span class="ledger__num">01</span>
+                <div>
+                  <span class="ledger__title">Kiinteistöt</span>
+                  <span class="ledger__desc">Historialliset arvokohteet, vuokra-asunnot sekä teollisuus-, varasto- ja toimitilakiinteistöt.</span>
+                </div>
+              </li>
+              <li>
+                <span class="ledger__num">02</span>
+                <div>
+                  <span class="ledger__title">Listaamattomat osakkeet</span>
+                  <span class="ledger__desc">Aktiivinen omistajuus, hallitustyöskentely sekä neuvonta yritysjärjestelyissä ja rahoituksessa.</span>
+                </div>
+              </li>
+              <li>
+                <span class="ledger__num">03</span>
+                <div>
+                  <span class="ledger__title">Kansainväliset osakemarkkinat</span>
+                  <span class="ledger__desc">Pitkäjänteinen, hajautettu sijoittaminen vakaan kokonaissalkun tueksi.</span>
+                </div>
+              </li>
+            </ol>
           </div>
 
-          <div class="hero__meta" aria-label="Sijoitusyhtiön painopisteet">
-            <div>
-              <span class="hero__metric-val">Kiinteistöt</span>
-              <span class="hero__metric-label">Asunto-, teollisuus- ja arvo­kohteet</span>
-            </div>
-            <div>
-              <span class="hero__metric-val">Listaamattomat</span>
-              <span class="hero__metric-label">Aktiivinen omistajuus ja hallitustyö</span>
-            </div>
-            <div>
-              <span class="hero__metric-val">Osakemarkkinat</span>
-              <span class="hero__metric-label">Kansainvälinen hajautus</span>
-            </div>
+          <div class="diptych reveal">
+            <figure class="diptych__primary">
+              <img src="./images/fortress-tower.jpg"
+                   alt="Mustavalkoinen kuva kivisestä linnoitustornista ja muurista"
+                   loading="lazy"
+                   width="1280"
+                   height="853">
+              <figcaption>Kestävyys ja vakaus · Pitkäjänteinen omistajuus</figcaption>
+            </figure>
+
+            <figure class="diptych__secondary">
+              <img src="./images/nastola-map-detail.jpg"
+                   alt="Mustavalkoinen historiallinen kartta Nastolan ja Orimattilan alueesta"
+                   loading="lazy"
+                   width="756"
+                   height="832">
+              <figcaption>Historiallinen Nastolan kartta · Juuret Päijät-Hämeessä</figcaption>
+            </figure>
           </div>
         </div>
 
-        <div class="hero__media">
-          <figure class="hero__frame">
-            <img src="./images/fortress-stone-wall.jpg"
-                 alt="Järeä luonnonkivistä muurattu linnamainen kivimuuri ja puinen penkki puiden katveessa"
-                 class="hero__img"
-                 fetchpriority="high"
-                 width="1500"
-                 height="1000">
-            <figcaption class="hero__caption">
-              <span><strong>Vankka perusta</strong> · Pitkäjänteinen arvonluonti</span>
-              <span>Nastola, Suomi</span>
-            </figcaption>
+        <div class="partners-strip reveal">
+          <span class="kicker">Yhteistyö</span>
+          <h2>Kenen kanssa teemme yhteistyötä</h2>
+          <div class="partners-strip__grid">
+            <div>
+              <h3>Yrittäjät ja toimiva johto</h3>
+              <p>
+                Listaamattomat kasvuyhtiöt ja vakiintuneet yritykset, jotka etsivät pitkäjänteistä
+                omistajaa, hallitusosaamista tai tukea yrityskauppoihin ja rahoitukseen.
+              </p>
+            </div>
+            <div>
+              <h3>Kanssasijoittajat</h3>
+              <p>
+                Kokenut kumppaniverkosto, jonka kanssa yhdistämme osaamisen ja pääoman valikoituihin
+                yhtiö- ja kiinteistökehityshankkeisiin.
+              </p>
+            </div>
+            <div>
+              <h3>Kiinteistö- ja toimitilakumppanit</h3>
+              <p>
+                Kiinteistökehityskohteet sekä vuokrattavat teollisuus-, varasto- ja toimitilat Lahden
+                Kujalan ja Ala-Okeroisen yritysalueilla.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIJOITUSKOHTEET — MUSEUM 1PX HAIRLINE GRID WITH FLOATING DUAL-THEME LOGOS -->
+    <section class="band" id="sijoituskohteet">
+      <div class="container">
+        <div class="band-head band-head--split reveal">
+          <div>
+            <span class="kicker">Portfolio</span>
+            <h2>Sijoituskohteet</h2>
+            <p>
+              Valitsemme sijoituskohteita, joissa voimme hyödyntää asiantuntemustamme ja aktiivista
+              omistajuuttamme pitkäaikaisen arvon luomiseksi. Alla esimerkkejä sijoituskohteistamme.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="group" aria-label="Suodata sijoituskohteita" data-portfolio-filters>
+          <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">Kaikki</button>
+          <button type="button" class="filter-tab" data-filter="yhtiot" aria-pressed="false">Listaamattomat yhtiöt</button>
+          <button type="button" class="filter-tab" data-filter="kiinteistot" aria-pressed="false">Kiinteistöt</button>
+          <span class="filter-meta" role="status" aria-live="polite" data-portfolio-status>7 / 7</span>
+        </div>
+
+        <div class="portfolio-ledger" data-portfolio-grid>
+          <article class="holding reveal" data-category="yhtiot">
+            <div class="holding__mark">
+              <picture>
+                <source srcset="./images/portfolio-hogforsgst-light.png" media="(prefers-color-scheme: dark)">
+                <img src="./images/portfolio-hogforsgst-dark.png" alt="HögforsGST Oy" loading="lazy" width="520" height="181">
+              </picture>
+            </div>
+            <span class="holding__cat">Listaamaton yhtiö · Energia</span>
+            <h3>HögforsGST Oy</h3>
+            <p class="holding__desc">
+              HögforsGST on suomalainen, korkeatasoisten lämmitys- ja jäähdytysjärjestelmien
+              valmistukseen, myyntiin ja markkinointiin erikoistunut yritys.
+            </p>
+            <p class="holding__facts">Liikevaihto n. 45 m€ · 230 työntekijää</p>
+            <div class="holding__foot">
+              <a href="https://hogforsgst.com/fi/" class="arrow-link" target="_blank" rel="noopener">hogforsgst.com &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="kiinteistot">
+            <div class="holding__mark holding__mark--tall">
+              <picture>
+                <source srcset="./images/portfolio-aurinkolinna-light.png" media="(prefers-color-scheme: dark)">
+                <img src="./images/portfolio-aurinkolinna-dark.png" alt="Nastolan Aurinkolinna" loading="lazy" width="308" height="179">
+              </picture>
+            </div>
+            <span class="holding__cat">Kiinteistöt · Nastola</span>
+            <h3>As Oy Nastolan Aurinkola</h3>
+            <p class="holding__desc">
+              100 vuotta vanha W.G. Palmqvistin suunnittelema jugendlinna, joka on palautettu entiseen
+              loistoonsa mittavassa saneerauksessa.
+            </p>
+            <div class="holding__foot">
+              <a href="https://nastolanaurinkolinna.fi/" class="arrow-link" target="_blank" rel="noopener">nastolanaurinkolinna.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="kiinteistot">
+            <div class="holding__mark">
+              <picture>
+                <source srcset="./images/portfolio-onniasunnot-light.png" media="(prefers-color-scheme: dark)">
+                <img src="./images/portfolio-onniasunnot-dark.png" alt="Onniasunnot Oy" loading="lazy" width="480" height="218">
+              </picture>
+            </div>
+            <span class="holding__cat">Kiinteistöt · Asunnot &amp; logistiikka</span>
+            <h3>Onniasunnot Oy</h3>
+            <p class="holding__desc">
+              Onniasunnot on kiinteistökehittäjä ja -sijoittaja, joka omistaa laajan
+              vuokra-asuntoportfolion sekä teollisuus- ja logistiikkakiinteistöjä yhteensä yli
+              20 000 m².
+            </p>
+            <p class="holding__facts">Yli 20 000 m² kiinteistöportfolio</p>
+            <div class="holding__foot">
+              <a href="https://onniasunnot.fi" class="arrow-link" target="_blank" rel="noopener">onniasunnot.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="yhtiot">
+            <div class="holding__mark holding__mark--wide">
+              <picture>
+                <source srcset="./images/portfolio-coolfellas-light.png" media="(prefers-color-scheme: dark)">
+                <img src="./images/portfolio-coolfellas-dark.png" alt="CoolFellas Oy" loading="lazy" width="520" height="122">
+              </picture>
+            </div>
+            <span class="holding__cat">Listaamaton yhtiö · Energia &amp; kiinteistötekniikka</span>
+            <h3>CoolFellas Oy</h3>
+            <p class="holding__desc">
+              CoolFellas on energia- ja kiinteistötekniikan kasvuyhtiö, joka tarjoaa lämmityksen,
+              jäähdytyksen, kylmän ja energiatehokkuuden ratkaisuja sekä niihin liittyviä huolto- ja
+              elinkaaripalveluita. Yhtiö yhdistää vahvaa teknistä osaamista, kokonaisvastuullista
+              palvelua ja pitkäjänteistä liiketoiminnan kehittämistä.
+            </p>
+            <p class="holding__facts">Liikevaihto n. 10 m€ · 45 työntekijää</p>
+            <div class="holding__foot">
+              <a href="https://coolfellas.fi" class="arrow-link" target="_blank" rel="noopener">coolfellas.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="yhtiot">
+            <div class="holding__mark holding__mark--tall">
+              <picture>
+                <source srcset="./images/portfolio-accuheat-light.png" media="(prefers-color-scheme: dark)">
+                <img src="./images/portfolio-accuheat-dark.png" alt="AccuHeat Oy — Smart Thermal Storage" loading="lazy" width="480" height="275">
+              </picture>
+            </div>
+            <span class="holding__cat">Listaamaton yhtiö · Energiateknologia</span>
+            <h3>AccuHeat Oy</h3>
+            <p class="holding__desc">
+              AccuHeat Oy on suomalainen energiateknologiayritys, joka kehittää älykkäitä
+              lämpöenergiaratkaisuja kiinteistöjen energiatehokkuuden parantamiseksi. Yrityksen
+              tavoitteena on pienentää kiinteistöjen energiakustannuksia ja huipputehontarvetta
+              kestävällä ja tehokkaalla tavalla.
+            </p>
+            <div class="holding__foot">
+              <a href="https://accuheat.fi" class="arrow-link" target="_blank" rel="noopener">accuheat.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="kiinteistot">
+            <div class="holding__mark">
+              <div class="holding__monogram">
+                <span class="holding__monogram-main">Paanakatu 6</span>
+                <span class="holding__monogram-sub">Kujala · Lahti</span>
+              </div>
+            </div>
+            <span class="holding__cat">Kiinteistöt · Teollisuus &amp; logistiikka</span>
+            <h3>Kiinteistö Oy Paanakatu 6</h3>
+            <p class="holding__desc">
+              Kiinteistöyhtiö Lahden Kujalassa lähellä moottoritien liittymää, jossa Hartman Fortress
+              Oy:llä on vuokrattavia teollisuus-, varasto- ja logistiikkatiloja.
+            </p>
+            <div class="holding__foot">
+              <a href="#yhteystiedot" class="arrow-link">Tiedustele tiloja &rarr;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="kiinteistot">
+            <div class="holding__mark">
+              <div class="holding__monogram">
+                <span class="holding__monogram-main">Vieterikatu 7</span>
+                <span class="holding__monogram-sub">Ala-Okeroinen · Lahti</span>
+              </div>
+            </div>
+            <span class="holding__cat">Kiinteistöt · Teollisuus &amp; toimitilat</span>
+            <h3>Kiinteistö Oy Vieterikatu 7</h3>
+            <p class="holding__desc">
+              Kiinteistöyhtiö Lahden Ala-Okeroisen yritysalueella, jossa Hartman Fortress Oy:llä on
+              vuokrattavia teollisuus-, varasto- ja toimitiloja.
+            </p>
+            <div class="holding__foot">
+              <a href="#yhteystiedot" class="arrow-link">Tiedustele tiloja &rarr;</a>
+            </div>
+          </article>
+
+          <article class="holding holding--cta reveal">
+            <span class="holding__cat">Uudet mahdollisuudet</span>
+            <h3>Uusi sijoitus Oy</h3>
+            <p class="holding__desc">
+              Etsimme jatkuvasti uusia mahdollisuuksia lisätä arvoa sijoitussalkkuumme. Jos sinulla on
+              kiinnostava kohde, joka hyötyisi strategisesta omistajuudesta, neuvonnasta tai rahoituksen
+              järjestämisestä, kuulemme siitä mielellämme.
+            </p>
+            <div class="holding__foot">
+              <a href="#yhteystiedot" class="btn btn--sm">Keskustele kanssamme</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIIMI — QUIET MONOCHROME PORTRAIT GALLERY -->
+    <section class="band band--stone" id="tiimi">
+      <div class="container">
+        <div class="band-head reveal">
+          <span class="kicker">Ihmiset &amp; kumppanit</span>
+          <h2>Tiimimme</h2>
+          <p class="lead">
+            Hartman Fortress uskoo, että jokainen sijoitus vaatii juuri oikeanlaisen tiimin. Kokoamme
+            sijoituksiimme osaavimmat asiantuntijat ja yhteistyökumppanit, jotka yhdistävät strategisen
+            suunnittelun, yrityskauppojen, rahoituksen ja kiinteistökehityksen käytännön kokemuksen.
+          </p>
+        </div>
+
+        <div class="team-gallery">
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="./images/team-antti-hartman.jpg"
+                   alt="Mustavalkoinen muotokuva: Antti Hartman, toimitusjohtaja ja omistaja"
+                   loading="lazy"
+                   width="800"
+                   height="533">
+            </figure>
+            <span class="person__role">Toimitusjohtaja / omistaja</span>
+            <h3>Antti Hartman, KTM</h3>
+            <p class="person__bio">
+              20 vuoden johtajakokemus kansainvälisessä liiketoiminnassa, josta 16 vuotta
+              toimitusjohtajana. Erityisalueet: yritysjärjestelyt, rahoitus, kiinteistöt, energia,
+              liiketoiminnan kehittäminen ja -johtaminen.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/antti-hartman-42096513/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+              <a href="mailto:antti@hartmanfortress.fi" class="arrow-link">Sähköposti</a>
+            </div>
+          </article>
+
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="./images/team-matti-pietila.jpg"
+                   alt="Mustavalkoinen muotokuva: Advisor Matti Pietilä, KTM"
+                   loading="lazy"
+                   width="800"
+                   height="533">
+            </figure>
+            <span class="person__role">Advisor</span>
+            <h3>Matti Pietilä, KTM</h3>
+            <p class="person__bio">
+              15 vuoden johtaja- ja yrittäjäkokemus pääosin verkkokaupan, kiertotalouden ja
+              kiinteistökehittämisen aloilta. Toimii Hartman Fortress Oy:n kanssasijoittajana mm.
+              As Oy Nastolan Aurinkolassa ja Onniasunnot Oy:ssä. Codexo Oy:n ja Finlandia Kirja Oy:n
+              toimitusjohtaja ja pääomistaja.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/matti-pietila/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+            </div>
+          </article>
+
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="./images/team-joel-makela.jpg"
+                   alt="Mustavalkoinen muotokuva: Advisor Joel Mäkelä"
+                   loading="lazy"
+                   width="800"
+                   height="534">
+            </figure>
+            <span class="person__role">Advisor</span>
+            <h3>Joel Mäkelä</h3>
+            <p class="person__bio">
+              20 vuoden yrittäjäkokemus puusepänteollisuudesta ja kiinteistökehittämisestä. Toimii
+              Hartman Fortress Oy:n kanssasijoittajana mm. As Oy Nastolan Aurinkolassa ja Onniasunnot
+              Oy:ssä. Fineco Kiinteistöt Oy:n toimitusjohtaja ja omistaja.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/joel-m%C3%A4kel%C3%A4-69b22b80/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="map-banner reveal">
+          <div>
+            <span class="kicker">Ajankohtaista</span>
+            <h3>Seuraa Hartman Fortressia LinkedInissä</h3>
+            <p>
+              Jaamme LinkedInissä ajankohtaisia päivityksiä toiminnastamme, näkökulmia
+              sijoitusstrategiasta sekä kohdeyhtiöidemme kehityksestä.
+            </p>
+            <div style="margin-block-start: 1.35rem;">
+              <a href="https://www.linkedin.com/company/105134396/" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">Seuraa LinkedInissä &#8599;</a>
+            </div>
+          </div>
+
+          <figure>
+            <img src="./images/nastola-map-wide.jpg"
+                 alt="Mustavalkoinen panoraamakartta historiallisesta Nastolasta, Villähteestä ja Orimattilasta"
+                 loading="lazy"
+                 width="1600"
+                 height="740">
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- INVESTMENT FOCUS PILLARS -->
-    <section class="section section--stone">
-      <div class="container">
-        <div class="section-header section-header--split">
-          <div>
-            <span class="eyebrow">Toiminta-alueet</span>
-            <h2>Monipuolinen ja tasapainoinen sijoitussalkku</h2>
-            <p>
-              Sijoitamme laajasti kiinteistöihin, listaamattomiin osakkeisiin sekä kansainvälisille
-              osakemarkkinoille. Valitsemme kohteita, joissa asiantuntemuksemme ja aktiivinen
-              kumppanuutemme luovat kestävää arvoa.
-            </p>
-          </div>
-          <a href="./sijoitusfilosofia.html" class="text-link">Lue lisää toimintatavastamme &rarr;</a>
-        </div>
-
-        <div class="card-grid card-grid--3">
-          <article class="pillar-card">
-            <span class="pillar-card__num">01</span>
-            <h3>Listaamattomat yhtiöt</h3>
-            <p>
-              Tuemme kohdeyhtiöitämme strategisessa suunnittelussa, yrityskaupoissa ja rahoituksessa
-              sekä osallistumme aktiivisesti hallitustyöskentelyyn kasvun keskeisissä vaiheissa.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-card__num">02</span>
-            <h3>Kiinteistökehitys ja -omistus</h3>
-            <p>
-              Sijoitamme ja kehitämme kiinteistöjä aina historiallisesta jugendlinnasta vuokra-asuntoihin
-              sekä Lahden alueen teollisuus-, varasto- ja toimitilakiinteistöihin.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-card__num">03</span>
-            <h3>Kansainväliset osakemarkkinat</h3>
-            <p>
-              Kansainväliset osakesijoitukset tasapainottavat salkkuamme ja tukevat pitkäjänteistä,
-              vakavaraiselle perustalle rakentuvaa sijoitustoimintaa.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SELECTED PORTFOLIO HIGHLIGHTS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header section-header--split">
-          <div>
-            <span class="eyebrow">Sijoituskohteet</span>
-            <h2>Esimerkkejä sijoituskohteistamme</h2>
-            <p>
-              Jokainen sijoituksemme perustuu huolelliseen analyysiin kohteen kasvupotentiaalista ja
-              strategisesta sopivuudesta salkkuumme.
-            </p>
-          </div>
-          <a href="./sijoituskohteet.html" class="text-link">Kaikki 7 kohdetta &rarr;</a>
-        </div>
-
-        <div class="portfolio-grid portfolio-grid--3">
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="./images/portfolio-hogforsgst.png" alt="HögforsGST Oy:n logo" loading="lazy" width="560" height="195">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Listaamaton yhtiö</span>
-              <h3>HögforsGST Oy</h3>
-              <p>
-                Suomalainen, korkeatasoisten lämmitys- ja jäähdytysjärjestelmien valmistukseen, myyntiin
-                ja markkinointiin erikoistunut yritys.
-              </p>
-              <p class="portfolio-card__facts">Liikevaihto n. 45 m€ · 230 työntekijää</p>
-              <div class="portfolio-card__foot">
-                <a href="https://hogforsgst.com/fi/" class="text-link" target="_blank" rel="noopener">hogforsgst.com &rarr;</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="./images/portfolio-coolfellas.png" alt="CoolFellas Oy:n logo" loading="lazy" width="560" height="131">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Listaamaton yhtiö</span>
-              <h3>CoolFellas Oy</h3>
-              <p>
-                Energia- ja kiinteistötekniikan kasvuyhtiö, joka tarjoaa lämmityksen, jäähdytyksen, kylmän
-                ja energiatehokkuuden ratkaisuja sekä elinkaaripalveluita.
-              </p>
-              <p class="portfolio-card__facts">Liikevaihto n. 10 m€ · 45 työntekijää</p>
-              <div class="portfolio-card__foot">
-                <a href="https://coolfellas.fi" class="text-link" target="_blank" rel="noopener">coolfellas.fi &rarr;</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="./images/portfolio-onniasunnot.png" alt="Onniasunnot Oy:n logo" loading="lazy" width="520" height="236">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Kiinteistöt</span>
-              <h3>Onniasunnot Oy</h3>
-              <p>
-                Kiinteistökehittäjä ja -sijoittaja, joka omistaa laajan vuokra-asuntoportfolion sekä
-                teollisuus- ja logistiikkakiinteistöjä.
-              </p>
-              <p class="portfolio-card__facts">Yhteensä yli 20 000 m²</p>
-              <div class="portfolio-card__foot">
-                <a href="https://onniasunnot.fi" class="text-link" target="_blank" rel="noopener">onniasunnot.fi &rarr;</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div style="margin-block-start: 2rem;">
-          <a href="./sijoituskohteet.html" class="btn btn--secondary">Katso kaikki sijoituskohteet (7)</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- HERITAGE & ACTIVE OWNERSHIP WITH HISTORICAL NASTOLA MAP -->
-    <section class="section section--stone">
-      <div class="container split split--wide-media">
-        <div>
-          <span class="eyebrow">Aktiivinen omistajuus</span>
-          <h2>Rohkeasti tekoihin, tavoitteena kestävä menestys</h2>
+    <!-- 5. YHTEYSTIEDOT & LUOTTAMUKSELLINEN YHTEYDENOTTOLOMAKE -->
+    <section class="band" id="yhteystiedot">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="kicker">Yhteystiedot</span>
+          <h2>Aloita luottamuksellinen keskustelu</h2>
           <p>
-            Tavoitteemme on olla pitkäjänteinen ja luotettava kumppani, joka tuo todellista lisäarvoa
-            yritysten kasvun ja kehityksen keskeisiin vaiheisiin. Hyödynnämme kokemustamme ja verkostoamme
-            auttaaksemme kohdeyhtiöitämme rakentamaan pitkäaikaista arvoa.
+            Ota yhteyttä sijoituskohteisiin, kanssasijoittamiseen, hallitustyöhön tai vuokrattaviin
+            toimitiloihin liittyen.
           </p>
-          <p>
-            Jokainen sijoitus vaatii juuri oikeanlaisen tiimin — kokoamme kohteiden ympärille kokeneet
-            kanssasijoittajat, toimialatuntijat ja hallitusosaajat.
-          </p>
-          <div class="btn-group" style="margin-block-start: 1.5rem;">
-            <a href="./tiimi.html" class="btn btn--primary">Tutustu tiimiin</a>
-            <a href="./sijoitusfilosofia.html" class="btn btn--secondary">Kenen kanssa teemme yhteistyötä</a>
-          </div>
+
+          <ul class="contact-ledger">
+            <li>
+              <span class="contact-ledger__label">Yhtiö</span>
+              <span class="contact-ledger__val">Hartman Fortress Oy</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Yhteyshenkilö</span>
+              <span class="contact-ledger__val">Antti Hartman, KTM</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Puhelin</span>
+              <a class="contact-ledger__val" href="tel:+358400738325">+358 400 738 325</a>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Sähköposti</span>
+              <a class="contact-ledger__val" href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Osoite</span>
+              <span class="contact-ledger__val">Aurinkolantie 5 A 5, 15560 Nastola</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Y-tunnus</span>
+              <span class="contact-ledger__val">2468113-8</span>
+            </li>
+          </ul>
         </div>
 
-        <figure class="media-frame">
-          <img src="./images/nastola-map-wide.jpg"
-               alt="Historiallinen kartta Nastolan, Villähteen ja Orimattilan seudusta"
-               loading="lazy"
-               width="1600"
-               height="740">
-          <figcaption>Juuret Nastolassa ja Päijät-Hämeessä — näkymä valtakunnalliseen ja kansainväliseen arvonluontiin.</figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="reveal">
+          <h3 id="contact-form-heading" style="margin-block-end: 1rem;">Yhteydenottolomake</h3>
+          <div class="preview-note" role="note">
+            <strong>Esikatselutila:</strong> Lomake tarkistaa kentät ja avaa viestin esikatselun
+            lähettämättä oikeaa sähköpostia. Tuotannossa viesti ohjataan suoraan osoitteeseen
+            <code>antti@hartmanfortress.fi</code>.
+          </div>
 
-    <!-- PARTNERSHIP CALL TO ACTION -->
-    <section class="section">
-      <div class="container">
-        <div class="opportunity-card">
-          <div>
-            <span class="eyebrow" style="color: var(--bronze-dark);">Yhteistyö &amp; uudet kohteet</span>
-            <h2>Uusi sijoitus Oy</h2>
-            <p>
-              Etsimme jatkuvasti uusia mahdollisuuksia lisätä arvoa sijoitussalkkuumme. Jos sinulla on
-              kiinnostava kohde, joka hyötyisi strategisesta omistajuudesta, neuvonnasta tai rahoituksen
-              järjestämisestä, keskustelemme siitä mielellämme luottamuksellisesti.
-            </p>
-          </div>
-          <div class="btn-group">
-            <a href="./yhteystiedot.html" class="btn btn--on-dark">Ota yhteyttä</a>
-            <a href="https://www.linkedin.com/company/105134396/" class="btn btn--outline-dark" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
+          <form id="contact-form" action="#yhteystiedot" method="POST" novalidate aria-labelledby="contact-form-heading">
+            <div id="form-summary-error" class="form-summary-error" role="alert" hidden></div>
+
+            <div class="hp-field" aria-hidden="true">
+              <label for="website_url">Verkkosivu</label>
+              <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <fieldset class="topic-fieldset">
+              <legend>Aihe</legend>
+              <div class="radio-grid">
+                <div class="radio-option">
+                  <input type="radio" id="topic-investment" name="topic" value="Sijoituskohde tai yritysjärjestely" checked>
+                  <label for="topic-investment">Sijoituskohde / yritysjärjestely</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-coinvest" name="topic" value="Kanssasijoittaminen">
+                  <label for="topic-coinvest">Kanssasijoittaminen</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-property" name="topic" value="Kiinteistöt ja toimitilat">
+                  <label for="topic-property">Kiinteistöt ja toimitilat</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-other" name="topic" value="Muu yhteydenotto">
+                  <label for="topic-other">Muu yhteydenotto</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-name">Nimi <span class="req-mark" aria-hidden="true">*</span></label>
+                <input type="text"
+                       id="contact-name"
+                       name="name"
+                       class="form-control"
+                       autocomplete="name"
+                       enterkeyhint="next"
+                       maxlength="120"
+                       required
+                       data-error="contact-name-error">
+                <div id="contact-name-error" class="error-msg">
+                  <span role="img" aria-label="Virhe">!</span> Kirjoita nimesi.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-org">Yritys / organisaatio</label>
+                <input type="text"
+                       id="contact-org"
+                       name="organization"
+                       class="form-control"
+                       autocomplete="organization"
+                       enterkeyhint="next"
+                       maxlength="120">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-email">Sähköposti <span class="req-mark" aria-hidden="true">*</span></label>
+                <span id="contact-email-hint" class="field-hint">Muoto: nimi@yritys.fi</span>
+                <input type="email"
+                       id="contact-email"
+                       name="email"
+                       class="form-control"
+                       autocomplete="email"
+                       autocorrect="off"
+                       autocapitalize="none"
+                       spellcheck="false"
+                       enterkeyhint="next"
+                       required
+                       aria-describedby="contact-email-hint"
+                       data-error="contact-email-error">
+                <div id="contact-email-error" class="error-msg">
+                  <span role="img" aria-label="Virhe">!</span> Anna kelvollinen sähköpostiosoite.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Puhelin</label>
+                <span id="contact-phone-hint" class="field-hint">Valinnainen</span>
+                <input type="tel"
+                       id="contact-phone"
+                       name="phone"
+                       class="form-control"
+                       autocomplete="tel"
+                       enterkeyhint="next"
+                       maxlength="40"
+                       aria-describedby="contact-phone-hint">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Viesti <span class="req-mark" aria-hidden="true">*</span></label>
+              <span id="contact-message-hint" class="field-hint">Vähintään 10 merkkiä</span>
+              <textarea id="contact-message"
+                        name="message"
+                        class="form-control"
+                        minlength="10"
+                        maxlength="3000"
+                        required
+                        aria-describedby="contact-message-hint"
+                        data-error="contact-message-error"></textarea>
+              <div id="contact-message-error" class="error-msg">
+                <span role="img" aria-label="Virhe">!</span> Kirjoita vähintään 10 merkkiä pitkä viesti.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="consent-row">
+                <input type="checkbox" id="contact-consent" name="consent" required data-error="contact-consent-error">
+                <label for="contact-consent">
+                  Hyväksyn yhteystietojeni käsittelyn yhteydenottoon vastaamiseksi
+                  <a href="./tietosuojaseloste.html">tietosuojaselosteen</a> mukaisesti.
+                  <span class="req-mark" aria-hidden="true">*</span>
+                </label>
+              </div>
+              <div id="contact-consent-error" class="error-msg">
+                <span role="img" aria-label="Virhe">!</span> Hyväksy tietojen käsittely jatkaaksesi.
+              </div>
+            </div>
+
+            <button type="submit" class="btn">Tarkista ja esikatsele viesti</button>
+          </form>
         </div>
       </div>
     </section>
   </main>
+
+  <dialog id="contact-preview-dialog" class="modal-dialog" closedby="any" aria-labelledby="preview-dialog-title">
+    <div class="modal-dialog__head">
+      <h2 id="preview-dialog-title" style="font-size: 1.5rem;">Viestin esikatselu</h2>
+      <button type="button" class="modal-dialog__close" data-close-preview aria-label="Sulje esikatselu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-dialog__body">
+      <p>
+        Lomakkeen tarkistus onnistui. Esikatselussa sähköpostia ei vielä lähetetä — tuotannossa
+        viesti toimitetaan osoitteeseen <strong>antti@hartmanfortress.fi</strong>.
+      </p>
+      <dl class="preview-dl">
+        <dt>Aihe</dt>
+        <dd id="preview-topic"></dd>
+        <dt>Nimi</dt>
+        <dd id="preview-name"></dd>
+        <dt>Yritys / organisaatio</dt>
+        <dd id="preview-org"></dd>
+        <dt>Sähköposti</dt>
+        <dd id="preview-email"></dd>
+        <dt>Puhelin</dt>
+        <dd id="preview-phone"></dd>
+        <dt>Viesti</dt>
+        <dd id="preview-message"></dd>
+      </dl>
+    </div>
+    <div class="modal-dialog__foot">
+      <button type="button" class="btn btn--ghost btn--sm" data-reset-form>Tyhjennä</button>
+      <button type="button" class="btn btn--sm" data-close-preview>Sulje</button>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container">
@@ -335,13 +717,13 @@
         </div>
 
         <div>
-          <h2 class="footer-heading">Sivusto</h2>
+          <h2 class="footer-heading">Osiot</h2>
           <ul class="footer-list">
-            <li><a href="./index.html">Etusivu</a></li>
-            <li><a href="./sijoitusfilosofia.html">Sijoitusfilosofia</a></li>
-            <li><a href="./sijoituskohteet.html">Sijoituskohteet</a></li>
-            <li><a href="./tiimi.html">Tiimi</a></li>
-            <li><a href="./yhteystiedot.html">Yhteystiedot</a></li>
+            <li><a href="#etusivu">Etusivu</a></li>
+            <li><a href="#yritys">Yritys</a></li>
+            <li><a href="#sijoituskohteet">Sijoituskohteet</a></li>
+            <li><a href="#tiimi">Tiimi</a></li>
+            <li><a href="#yhteystiedot">Yhteystiedot</a></li>
             <li><a href="./en/index.html" lang="en" hreflang="en">In English</a></li>
           </ul>
         </div>
@@ -354,7 +736,7 @@
             <li>Aurinkolantie 5 A 5, 15560 Nastola</li>
             <li><a href="tel:+358400738325">+358 400 738 325</a></li>
             <li><a href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a></li>
-            <li><a href="https://www.linkedin.com/company/105134396/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.linkedin.com/company/105134396/" target="_blank" rel="noopener">LinkedIn &#8599;</a></li>
           </ul>
         </div>
       </div>

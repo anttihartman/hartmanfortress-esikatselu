@@ -1,6 +1,7 @@
 /* ==========================================================================
    Hartman Fortress Oy — Käyttöliittymätoiminnot (natiivi JS, ei riippuvuuksia)
    - Saavutettava mobiilivalikko (<dialog> + pyyhkäisy / scroll-snap + vararatkaisut)
+   - Yksisivuisen ankkurinavigaation aktiivisen osion seuranta (IntersectionObserver)
    - Sijoituskohteiden kategoriasuodatus (aria-pressed + live-ilmoitus)
    - <dialog closedby="any"> -tuki vanhemmille selaimille
    ========================================================================== */
@@ -124,7 +125,42 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Portfolio Category Filtering (sijoituskohteet.html & en/portfolio.html)
+     2. Single-Page Anchor Scroll-Spy (subtle active underline in nav)
+     ------------------------------------------------------------------------ */
+  const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+  if (navLinks.length > 0) {
+    const sections = navLinks
+      .map((link) => ({
+        link,
+        section: document.querySelector(link.getAttribute('href'))
+      }))
+      .filter((item) => item.section);
+
+    if (sections.length > 0) {
+      const setActive = (id) => {
+        sections.forEach(({ link, section }) => {
+          link.classList.toggle('is-active', section.id === id);
+        });
+      };
+
+      const spy = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((e) => e.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+          if (visible[0]) {
+            setActive(visible[0].target.id);
+          }
+        },
+        { rootMargin: '-28% 0px -58% 0px', threshold: [0, 0.25, 0.5] }
+      );
+
+      sections.forEach(({ section }) => spy.observe(section));
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     3. Portfolio Category Filtering
      ------------------------------------------------------------------------ */
   const filterGroup = document.querySelector('[data-portfolio-filters]');
   const portfolioGrid = document.querySelector('[data-portfolio-grid]');
@@ -133,6 +169,7 @@
   if (filterGroup && portfolioGrid) {
     const buttons = [...filterGroup.querySelectorAll('[data-filter]')];
     const items = [...portfolioGrid.querySelectorAll('[data-category]')];
+    const ctaCell = portfolioGrid.querySelector('.holding--cta');
     const isEnglish = document.documentElement.lang.toLowerCase().startsWith('en');
 
     function applyFilter(category) {
@@ -143,14 +180,18 @@
         if (match) visibleCount += 1;
       });
 
+      if (ctaCell) {
+        ctaCell.classList.toggle('holding--span', visibleCount % 2 === 0);
+      }
+
       buttons.forEach((btn) => {
         btn.setAttribute('aria-pressed', btn.dataset.filter === category ? 'true' : 'false');
       });
 
       if (filterStatus) {
         filterStatus.textContent = isEnglish
-          ? `Showing ${visibleCount} of ${items.length} investments`
-          : `Näytetään ${visibleCount} / ${items.length} sijoituskohdetta`;
+          ? `${visibleCount} / ${items.length}`
+          : `${visibleCount} / ${items.length}`;
       }
     }
 
@@ -160,7 +201,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Light-dismiss fallback for <dialog closedby="any">
+     4. Light-dismiss fallback for <dialog closedby="any">
      ------------------------------------------------------------------------ */
   if (!('closedBy' in HTMLDialogElement.prototype)) {
     const isOutside = (event, dialog) => {

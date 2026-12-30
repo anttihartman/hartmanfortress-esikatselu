@@ -11,8 +11,6 @@
     "redirects": [
       { "source": "/etusivu", "destination": "/", "type": 301 },
       { "source": "/etusivu/", "destination": "/", "type": 301 },
-      { "source": "/yritys", "destination": "/sijoitusfilosofia", "type": 301 },
-      { "source": "/yritys/", "destination": "/sijoitusfilosofia", "type": 301 },
       { "source": "/tietosuojaseloste/", "destination": "/tietosuojaseloste", "type": 301 }
     ],
     "headers": [

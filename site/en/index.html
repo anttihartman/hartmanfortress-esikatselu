@@ -6,13 +6,14 @@
   <meta name="color-scheme" content="light dark">
   <meta name="robots" content="noindex, nofollow">
   <title>Hartman Fortress Oy | Building a Sustainable Future</title>
-  <meta name="description" content="Hartman Fortress Oy is a Finnish investment company investing in real estate, unlisted equities, and international equity markets alongside co-investors and management teams.">
+  <meta name="description" content="Hartman Fortress Oy is a Finnish investment company investing in real estate, unlisted equities, and international equity markets alongside co-investors and company management.">
   <link rel="icon" type="image/png" href="../images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=1">
-  <script src="../js/main.js?v=1" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=2">
+  <script src="../js/main.js?v=2" defer></script>
+  <script src="../js/contact.js?v=2" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
@@ -23,38 +24,33 @@
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="./index.html" class="brand" aria-label="Hartman Fortress Oy — Home">
+      <a href="#top" class="brand" aria-label="Hartman Fortress Oy — Home">
         <picture>
           <source srcset="../images/logo-fortress-light.png" media="(prefers-color-scheme: dark)">
           <img src="../images/logo-fortress-dark.png" alt="Hartman Fortress" class="brand__logo" width="640" height="456">
         </picture>
-        <span class="brand__meta">
-          <span class="brand__name">Hartman Fortress</span>
-          <span class="brand__sub">Investment Company</span>
-        </span>
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
         <ul>
-          <li><a href="./index.html" aria-current="page">Home</a></li>
-          <li><a href="./philosophy.html">Philosophy</a></li>
-          <li><a href="./portfolio.html">Portfolio</a></li>
-          <li><a href="./team.html">Team</a></li>
-          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="#philosophy">Company</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Language selector">
           <a href="../index.html" lang="fi" hreflang="fi" aria-label="Vaihda suomeksi">FI</a>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
           <span class="is-active" aria-current="true">EN</span>
         </div>
-        <a href="./contact.html" class="btn btn--primary btn--sm header-cta">Contact Us</a>
         <button id="drawer-open" type="button" class="menu-trigger" aria-expanded="false" aria-controls="nav-drawer">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
           </svg>
           Menu
         </button>
@@ -66,29 +62,26 @@
     <div class="Drawer-scroller">
       <nav class="Drawer-sheet" aria-label="Mobile navigation">
         <div class="Drawer-head">
-          <a href="./index.html" class="Drawer-brand">
-            <img src="../images/logo-fortress-light.png" alt="Hartman Fortress" width="640" height="456">
-            <span class="Drawer-title">Hartman Fortress</span>
-          </a>
+          <img src="../images/logo-fortress-light.png" alt="Hartman Fortress" width="640" height="456">
           <button id="drawer-close" type="button" class="Drawer-close" aria-label="Close menu" autofocus>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
           </button>
         </div>
         <ul class="Drawer-nav">
-          <li><a href="./index.html" aria-current="page">Home</a></li>
-          <li><a href="./philosophy.html">Philosophy</a></li>
-          <li><a href="./portfolio.html">Portfolio</a></li>
-          <li><a href="./team.html">Team</a></li>
-          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#philosophy">Company</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
           <li><a href="./privacy.html">Privacy Policy</a></li>
         </ul>
         <div class="Drawer-foot">
           <div class="Drawer-lang" role="group" aria-label="Language selector">
-            <a href="../index.html" lang="fi" hreflang="fi">Suomi (FI)</a>
-            <span class="is-active" aria-current="true">English (EN)</span>
+            <a href="../index.html" lang="fi" hreflang="fi">FI</a>
+            <span class="is-active" aria-current="true">EN</span>
           </div>
           <span>Aurinkolantie 5 A 5, 15560 Nastola, Finland</span>
           <a href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a>
@@ -99,228 +92,617 @@
   </dialog>
 
   <main id="main-content">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <span class="eyebrow">Hartman Fortress Oy · Building a Sustainable Future</span>
-          <h1>A Fortress of Trust – An Accelerator of Growth</h1>
+    <!-- 1. MONUMENTAL MINIMALIST HERO + BRIGHT UNOBSCURED MONOCHROME STONE WALL -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero__intro">
+          <span class="kicker">Hartman Fortress Oy · Investment Company</span>
+          <h1>Building a Sustainable Future</h1>
+          <p class="hero__tagline">A Fortress of Trust – An Accelerator of Growth</p>
           <p class="lead hero__lead">
             Hartman Fortress is a Finnish investment company committed to building lasting value
-            together with co-investors and active management teams. Successful investments are built
-            on enduring trust, strategic planning, and disciplined execution.
+            together with co-investors and active management teams.
           </p>
           <div class="btn-group">
-            <a href="./portfolio.html" class="btn btn--primary">Explore Portfolio</a>
-            <a href="./philosophy.html" class="btn btn--secondary">Investment Philosophy</a>
+            <a href="#portfolio" class="btn">Portfolio</a>
+            <a href="#contact" class="btn btn--ghost">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container--wide">
+        <figure class="hero__plate">
+          <img src="../images/fortress-stone-wall.jpg"
+               alt="Black-and-white photograph of a monumental fitted stone wall with a wooden bench framed by two trees"
+               fetchpriority="high"
+               width="1500"
+               height="1000">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. COMPANY & INVESTMENT PHILOSOPHY -->
+    <section class="band band--stone" id="philosophy">
+      <div class="container">
+        <div class="editorial-grid">
+          <div class="editorial-story reveal">
+            <span class="kicker">Company &amp; Philosophy</span>
+            <h2>Enduring Trust, Strategic Clarity, Disciplined Execution</h2>
+            <p class="lead">
+              We recognise that successful investments rest on enduring trust, strategic planning, and
+              careful execution. We invest broadly across real estate, unlisted equities, and
+              international equity markets, creating a resilient and well-balanced portfolio.
+            </p>
+
+            <h3>Decisive Action, Aimed at Lasting Success</h3>
+            <p>
+              Hartman Fortress supports unlisted companies with strategic planning, M&amp;A and
+              financing advisory, and active board participation. Our goal is to serve as a dependable,
+              long-term partner adding concrete value at pivotal stages of growth and development —
+              drawing on our hands-on experience to help portfolio companies build durable long-term
+              value.
+            </p>
+
+            <ol class="ledger" aria-label="Core investment areas">
+              <li>
+                <span class="ledger__num">01</span>
+                <div>
+                  <span class="ledger__title">Real Estate</span>
+                  <span class="ledger__desc">Heritage landmarks, residential rental portfolios, and industrial, warehouse, and commercial properties.</span>
+                </div>
+              </li>
+              <li>
+                <span class="ledger__num">02</span>
+                <div>
+                  <span class="ledger__title">Unlisted Equities</span>
+                  <span class="ledger__desc">Active ownership, board work, and advisory across corporate transactions and financing.</span>
+                </div>
+              </li>
+              <li>
+                <span class="ledger__num">03</span>
+                <div>
+                  <span class="ledger__title">International Equity Markets</span>
+                  <span class="ledger__desc">Long-term global diversification underpinning a resilient overall portfolio.</span>
+                </div>
+              </li>
+            </ol>
           </div>
 
-          <div class="hero__meta" aria-label="Core investment pillars">
-            <div>
-              <span class="hero__metric-val">Real Estate</span>
-              <span class="hero__metric-label">Residential, industrial &amp; heritage</span>
-            </div>
-            <div>
-              <span class="hero__metric-val">Unlisted Equity</span>
-              <span class="hero__metric-label">Active ownership &amp; board work</span>
-            </div>
-            <div>
-              <span class="hero__metric-val">Public Equities</span>
-              <span class="hero__metric-label">International diversification</span>
-            </div>
+          <div class="diptych reveal">
+            <figure class="diptych__primary">
+              <img src="../images/fortress-tower.jpg"
+                   alt="Black-and-white photograph of a stone fortress tower and rampart"
+                   loading="lazy"
+                   width="1280"
+                   height="853">
+              <figcaption>Permanence &amp; Stability · Long-Term Ownership</figcaption>
+            </figure>
+
+            <figure class="diptych__secondary">
+              <img src="../images/nastola-map-detail.jpg"
+                   alt="Black-and-white historical map of Nastola and Orimattila in Southern Finland"
+                   loading="lazy"
+                   width="756"
+                   height="832">
+              <figcaption>Historical Map of Nastola · Rooted in Päijät-Häme</figcaption>
+            </figure>
           </div>
         </div>
 
-        <div class="hero__media">
-          <figure class="hero__frame">
-            <img src="../images/fortress-stone-wall.jpg"
-                 alt="Monumental fitted stone fortress wall with a wooden bench framed by two trees"
-                 class="hero__img"
-                 fetchpriority="high"
-                 width="1500"
-                 height="1000">
-            <figcaption class="hero__caption">
-              <span><strong>Enduring Foundation</strong> · Long-term value creation</span>
-              <span>Nastola, Finland</span>
-            </figcaption>
+        <div class="partners-strip reveal">
+          <span class="kicker">Collaboration</span>
+          <h2>Who We Partner With</h2>
+          <div class="partners-strip__grid">
+            <div>
+              <h3>Founders &amp; Management</h3>
+              <p>
+                Unlisted growth companies and established businesses seeking a committed owner, board
+                competence, or support in M&amp;A and financing.
+              </p>
+            </div>
+            <div>
+              <h3>Co-Investors</h3>
+              <p>
+                An experienced network of partners with whom we combine domain expertise and capital
+                across selected corporate and real estate investments.
+              </p>
+            </div>
+            <div>
+              <h3>Property &amp; Commercial Partners</h3>
+              <p>
+                Real estate development projects as well as leasable industrial, warehouse, and
+                commercial premises in Lahti’s Kujala and Ala-Okeroinen districts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PORTFOLIO — MUSEUM 1PX HAIRLINE GRID -->
+    <section class="band" id="portfolio">
+      <div class="container">
+        <div class="band-head band-head--split reveal">
+          <div>
+            <span class="kicker">Investments</span>
+            <h2>Portfolio</h2>
+            <p>
+              We select investments where our expertise and active ownership create durable long-term
+              value. Below are selected examples from our portfolio.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="group" aria-label="Filter investments" data-portfolio-filters>
+          <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-tab" data-filter="companies" aria-pressed="false">Unlisted Companies</button>
+          <button type="button" class="filter-tab" data-filter="real-estate" aria-pressed="false">Real Estate</button>
+          <span class="filter-meta" role="status" aria-live="polite" data-portfolio-status>7 / 7</span>
+        </div>
+
+        <div class="portfolio-ledger" data-portfolio-grid>
+          <article class="holding reveal" data-category="companies">
+            <div class="holding__mark">
+              <picture>
+                <source srcset="../images/portfolio-hogforsgst-light.png" media="(prefers-color-scheme: dark)">
+                <img src="../images/portfolio-hogforsgst-dark.png" alt="HögforsGST Oy" loading="lazy" width="520" height="181">
+              </picture>
+            </div>
+            <span class="holding__cat">Unlisted Company · Energy</span>
+            <h3>HögforsGST Oy</h3>
+            <p class="holding__desc">
+              HögforsGST is a Finnish company specialising in the manufacture, sales, and marketing of
+              high-quality heating and cooling systems.
+            </p>
+            <p class="holding__facts">Revenue approx. €45M · 230 employees</p>
+            <div class="holding__foot">
+              <a href="https://hogforsgst.com/" class="arrow-link" target="_blank" rel="noopener">hogforsgst.com &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="real-estate">
+            <div class="holding__mark holding__mark--tall">
+              <picture>
+                <source srcset="../images/portfolio-aurinkolinna-light.png" media="(prefers-color-scheme: dark)">
+                <img src="../images/portfolio-aurinkolinna-dark.png" alt="Nastolan Aurinkolinna" loading="lazy" width="308" height="179">
+              </picture>
+            </div>
+            <span class="holding__cat">Real Estate · Nastola</span>
+            <h3>As Oy Nastolan Aurinkola</h3>
+            <p class="holding__desc">
+              A 100-year-old Art Nouveau castle designed by architect W.G. Palmqvist, restored to its
+              former splendour through an extensive renovation.
+            </p>
+            <div class="holding__foot">
+              <a href="https://nastolanaurinkolinna.fi/" class="arrow-link" target="_blank" rel="noopener">nastolanaurinkolinna.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="real-estate">
+            <div class="holding__mark">
+              <picture>
+                <source srcset="../images/portfolio-onniasunnot-light.png" media="(prefers-color-scheme: dark)">
+                <img src="../images/portfolio-onniasunnot-dark.png" alt="Onniasunnot Oy" loading="lazy" width="480" height="218">
+              </picture>
+            </div>
+            <span class="holding__cat">Real Estate · Residential &amp; Logistics</span>
+            <h3>Onniasunnot Oy</h3>
+            <p class="holding__desc">
+              Onniasunnot is a real estate developer and investor owning an extensive residential
+              rental portfolio alongside industrial and logistics properties totalling over 20,000 m².
+            </p>
+            <p class="holding__facts">Over 20,000 m² real estate portfolio</p>
+            <div class="holding__foot">
+              <a href="https://onniasunnot.fi" class="arrow-link" target="_blank" rel="noopener">onniasunnot.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="companies">
+            <div class="holding__mark holding__mark--wide">
+              <picture>
+                <source srcset="../images/portfolio-coolfellas-light.png" media="(prefers-color-scheme: dark)">
+                <img src="../images/portfolio-coolfellas-dark.png" alt="CoolFellas Oy" loading="lazy" width="520" height="122">
+              </picture>
+            </div>
+            <span class="holding__cat">Unlisted Company · Energy &amp; Building Tech</span>
+            <h3>CoolFellas Oy</h3>
+            <p class="holding__desc">
+              CoolFellas is a growth company in energy and building technology providing heating,
+              cooling, refrigeration, and energy-efficiency solutions together with maintenance and
+              lifecycle services — combining strong technical expertise, end-to-end responsibility,
+              and long-term business development.
+            </p>
+            <p class="holding__facts">Revenue approx. €10M · 45 employees</p>
+            <div class="holding__foot">
+              <a href="https://coolfellas.fi" class="arrow-link" target="_blank" rel="noopener">coolfellas.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="companies">
+            <div class="holding__mark holding__mark--tall">
+              <picture>
+                <source srcset="../images/portfolio-accuheat-light.png" media="(prefers-color-scheme: dark)">
+                <img src="../images/portfolio-accuheat-dark.png" alt="AccuHeat Oy — Smart Thermal Storage" loading="lazy" width="480" height="275">
+              </picture>
+            </div>
+            <span class="holding__cat">Unlisted Company · Energy Technology</span>
+            <h3>AccuHeat Oy</h3>
+            <p class="holding__desc">
+              AccuHeat Oy is a Finnish energy technology company developing intelligent thermal energy
+              solutions to improve building energy efficiency — reducing energy costs and peak power
+              demand sustainably and effectively.
+            </p>
+            <div class="holding__foot">
+              <a href="https://accuheat.fi" class="arrow-link" target="_blank" rel="noopener">accuheat.fi &#8599;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="real-estate">
+            <div class="holding__mark">
+              <div class="holding__monogram">
+                <span class="holding__monogram-main">Paanakatu 6</span>
+                <span class="holding__monogram-sub">Kujala · Lahti</span>
+              </div>
+            </div>
+            <span class="holding__cat">Real Estate · Industrial &amp; Logistics</span>
+            <h3>Kiinteistö Oy Paanakatu 6</h3>
+            <p class="holding__desc">
+              Real estate company in Kujala, Lahti near the motorway junction, where Hartman Fortress
+              Oy offers leasable industrial, warehouse, and logistics premises.
+            </p>
+            <div class="holding__foot">
+              <a href="#contact" class="arrow-link">Enquire about premises &rarr;</a>
+            </div>
+          </article>
+
+          <article class="holding reveal" data-category="real-estate">
+            <div class="holding__mark">
+              <div class="holding__monogram">
+                <span class="holding__monogram-main">Vieterikatu 7</span>
+                <span class="holding__monogram-sub">Ala-Okeroinen · Lahti</span>
+              </div>
+            </div>
+            <span class="holding__cat">Real Estate · Industrial &amp; Commercial</span>
+            <h3>Kiinteistö Oy Vieterikatu 7</h3>
+            <p class="holding__desc">
+              Real estate company in the Ala-Okeroinen business district in Lahti, where Hartman
+              Fortress Oy offers leasable industrial, warehouse, and commercial premises.
+            </p>
+            <div class="holding__foot">
+              <a href="#contact" class="arrow-link">Enquire about premises &rarr;</a>
+            </div>
+          </article>
+
+          <article class="holding holding--cta reveal">
+            <span class="holding__cat">New Opportunities</span>
+            <h3>New Investment Opportunity</h3>
+            <p class="holding__desc">
+              We continuously look for opportunities to strengthen our portfolio. If you have a
+              compelling company or real estate project that would benefit from strategic ownership,
+              advisory support, or financing, we would be pleased to hear from you.
+            </p>
+            <div class="holding__foot">
+              <a href="#contact" class="btn btn--sm">Start a Conversation</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEAM — QUIET MONOCHROME PORTRAIT GALLERY -->
+    <section class="band band--stone" id="team">
+      <div class="container">
+        <div class="band-head reveal">
+          <span class="kicker">People &amp; Partners</span>
+          <h2>Our Team</h2>
+          <p class="lead">
+            Hartman Fortress believes every investment requires the right team. We assemble capable
+            specialists and co-investors combining hands-on expertise across strategic planning,
+            M&amp;A, financing, and real estate development.
+          </p>
+        </div>
+
+        <div class="team-gallery">
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="../images/team-antti-hartman.jpg"
+                   alt="Black-and-white portrait of Antti Hartman, CEO and Owner"
+                   loading="lazy"
+                   width="800"
+                   height="533">
+            </figure>
+            <span class="person__role">CEO / Owner</span>
+            <h3>Antti Hartman, M.Sc. (Econ.)</h3>
+            <p class="person__bio">
+              20 years of leadership experience in international business, including 16 years as Chief
+              Executive Officer. Areas of expertise include M&amp;A, financing, real estate, energy,
+              business development, and executive leadership.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/antti-hartman-42096513/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+              <a href="mailto:antti@hartmanfortress.fi" class="arrow-link">Email</a>
+            </div>
+          </article>
+
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="../images/team-matti-pietila.jpg"
+                   alt="Black-and-white portrait of Advisor Matti Pietilä"
+                   loading="lazy"
+                   width="800"
+                   height="533">
+            </figure>
+            <span class="person__role">Advisor</span>
+            <h3>Matti Pietilä, M.Sc. (Econ.)</h3>
+            <p class="person__bio">
+              15 years of executive and entrepreneurial experience primarily in e-commerce, the
+              circular economy, and real estate development. Co-investor with Hartman Fortress Oy in
+              ventures including As Oy Nastolan Aurinkola and Onniasunnot Oy. CEO and principal owner
+              of Codexo Oy and Finlandia Kirja Oy.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/matti-pietila/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+            </div>
+          </article>
+
+          <article class="person reveal">
+            <figure class="person__frame">
+              <img src="../images/team-joel-makela.jpg"
+                   alt="Black-and-white portrait of Advisor Joel Mäkelä"
+                   loading="lazy"
+                   width="800"
+                   height="534">
+            </figure>
+            <span class="person__role">Advisor</span>
+            <h3>Joel Mäkelä</h3>
+            <p class="person__bio">
+              20 years of entrepreneurial experience in woodworking industry and real estate
+              development. Co-investor with Hartman Fortress Oy in ventures including As Oy Nastolan
+              Aurinkola and Onniasunnot Oy. CEO and owner of Fineco Kiinteistöt Oy.
+            </p>
+            <div class="person__links">
+              <a href="https://www.linkedin.com/in/joel-m%C3%A4kel%C3%A4-69b22b80/" class="arrow-link" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="map-banner reveal">
+          <div>
+            <span class="kicker">Updates</span>
+            <h3>Follow Hartman Fortress on LinkedIn</h3>
+            <p>
+              Follow our LinkedIn page for updates on our activities, perspectives on investment
+              strategy, and portfolio milestones.
+            </p>
+            <div style="margin-block-start: 1.35rem;">
+              <a href="https://www.linkedin.com/company/105134396/" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">Follow on LinkedIn &#8599;</a>
+            </div>
+          </div>
+
+          <figure>
+            <img src="../images/nastola-map-wide.jpg"
+                 alt="Panoramic black-and-white historical map of Nastola, Villähde, and Orimattila"
+                 loading="lazy"
+                 width="1600"
+                 height="740">
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section section--stone">
-      <div class="container">
-        <div class="section-header section-header--split">
-          <div>
-            <span class="eyebrow">Focus Areas</span>
-            <h2>A Diversified and Balanced Investment Portfolio</h2>
-            <p>
-              We invest across real estate, unlisted equities, and international equity markets —
-              focusing on opportunities where our experience and active partnership create durable
-              long-term value.
-            </p>
-          </div>
-          <a href="./philosophy.html" class="text-link">Read our philosophy &rarr;</a>
-        </div>
-
-        <div class="card-grid card-grid--3">
-          <article class="pillar-card">
-            <span class="pillar-card__num">01</span>
-            <h3>Unlisted Companies</h3>
-            <p>
-              We support unlisted companies through strategic planning, M&amp;A and financing advisory,
-              and active board participation during pivotal stages of growth and development.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-card__num">02</span>
-            <h3>Real Estate Development &amp; Ownership</h3>
-            <p>
-              We invest in and develop real estate ranging from a century-old Art Nouveau landmark to
-              rental housing portfolios and industrial, warehouse, and commercial properties in the
-              Lahti region.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-card__num">03</span>
-            <h3>International Equity Markets</h3>
-            <p>
-              Global equity allocations complement our direct holdings and support resilient,
-              well-balanced long-term capital stewardship.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header section-header--split">
-          <div>
-            <span class="eyebrow">Portfolio</span>
-            <h2>Selected Investments</h2>
-            <p>
-              Every investment is grounded in rigorous analysis of growth potential and strategic fit
-              within our portfolio.
-            </p>
-          </div>
-          <a href="./portfolio.html" class="text-link">View all 7 investments &rarr;</a>
-        </div>
-
-        <div class="portfolio-grid portfolio-grid--3">
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="../images/portfolio-hogforsgst.png" alt="HögforsGST Oy logo" loading="lazy" width="560" height="195">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Unlisted Equity</span>
-              <h3>HögforsGST Oy</h3>
-              <p>
-                Finnish manufacturer and marketer of high-quality heating and cooling systems for
-                modern energy infrastructure.
-              </p>
-              <p class="portfolio-card__facts">Revenue approx. €45M · 230 employees</p>
-              <div class="portfolio-card__foot">
-                <a href="https://hogforsgst.com/" class="text-link" target="_blank" rel="noopener">hogforsgst.com &rarr;</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="../images/portfolio-coolfellas.png" alt="CoolFellas Oy logo" loading="lazy" width="560" height="131">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Unlisted Equity</span>
-              <h3>CoolFellas Oy</h3>
-              <p>
-                Growth company in energy and building technology providing heating, cooling,
-                refrigeration, and energy-efficiency solutions alongside lifecycle services.
-              </p>
-              <p class="portfolio-card__facts">Revenue approx. €10M · 45 employees</p>
-              <div class="portfolio-card__foot">
-                <a href="https://coolfellas.fi" class="text-link" target="_blank" rel="noopener">coolfellas.fi &rarr;</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="portfolio-card">
-            <div class="logo-plaque">
-              <img src="../images/portfolio-onniasunnot.png" alt="Onniasunnot Oy logo" loading="lazy" width="520" height="236">
-            </div>
-            <div class="portfolio-card__body">
-              <span class="portfolio-card__tag">Real Estate</span>
-              <h3>Onniasunnot Oy</h3>
-              <p>
-                Real estate developer and investor owning an extensive residential rental portfolio as
-                well as industrial and logistics properties.
-              </p>
-              <p class="portfolio-card__facts">Over 20,000 m² total portfolio</p>
-              <div class="portfolio-card__foot">
-                <a href="https://onniasunnot.fi" class="text-link" target="_blank" rel="noopener">onniasunnot.fi &rarr;</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div style="margin-block-start: 2rem;">
-          <a href="./portfolio.html" class="btn btn--secondary">Explore full portfolio (7)</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--stone">
-      <div class="container split split--wide-media">
-        <div>
-          <span class="eyebrow">Active Ownership</span>
-          <h2>Decisive Action, Long-Term Partnership</h2>
+    <!-- 5. CONTACT & CONFIDENTIAL ENQUIRY FORM -->
+    <section class="band" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="kicker">Contact</span>
+          <h2>Start a Confidential Conversation</h2>
           <p>
-            Our ambition is to be a dependable, long-term partner that adds concrete value across the
-            defining milestones of each portfolio company. We draw on decades of hands-on executive and
-            entrepreneurial experience to help companies realise their full potential.
+            Reach out regarding investment opportunities, co-investing, board work, or leasable
+            commercial and industrial premises.
           </p>
-          <p>
-            Because every investment calls for the right combination of capabilities, we assemble
-            experienced co-investors, industry specialists, and advisors around each venture.
-          </p>
-          <div class="btn-group" style="margin-block-start: 1.5rem;">
-            <a href="./team.html" class="btn btn--primary">Meet the Team</a>
-            <a href="./philosophy.html" class="btn btn--secondary">Who We Partner With</a>
-          </div>
+
+          <ul class="contact-ledger">
+            <li>
+              <span class="contact-ledger__label">Company</span>
+              <span class="contact-ledger__val">Hartman Fortress Oy</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Primary Contact</span>
+              <span class="contact-ledger__val">Antti Hartman, M.Sc. (Econ.)</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Telephone</span>
+              <a class="contact-ledger__val" href="tel:+358400738325">+358 400 738 325</a>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Email</span>
+              <a class="contact-ledger__val" href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Address</span>
+              <span class="contact-ledger__val">Aurinkolantie 5 A 5, 15560 Nastola, Finland</span>
+            </li>
+            <li>
+              <span class="contact-ledger__label">Business ID</span>
+              <span class="contact-ledger__val">2468113-8</span>
+            </li>
+          </ul>
         </div>
 
-        <figure class="media-frame">
-          <img src="../images/nastola-map-wide.jpg"
-               alt="Historical map of Nastola, Villähde, and Orimattila in Southern Finland"
-               loading="lazy"
-               width="1600"
-               height="740">
-          <figcaption>Rooted in Nastola and Päijät-Häme — investing across Finland and international markets.</figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="reveal">
+          <h3 id="contact-form-heading" style="margin-block-end: 1rem;">Enquiry Form</h3>
+          <div class="preview-note" role="note">
+            <strong>Preview mode:</strong> This form validates your entries and opens a message
+            preview without sending an actual email. In production, submissions are delivered to
+            <code>antti@hartmanfortress.fi</code>.
+          </div>
 
-    <section class="section">
-      <div class="container">
-        <div class="opportunity-card">
-          <div>
-            <span class="eyebrow" style="color: var(--bronze-dark);">Partnerships &amp; New Opportunities</span>
-            <h2>Next Investment Opportunity</h2>
-            <p>
-              We continuously look for opportunities to strengthen our portfolio. If you have a
-              compelling company or real estate project that would benefit from strategic ownership,
-              advisory support, or financing, we welcome a confidential discussion.
-            </p>
-          </div>
-          <div class="btn-group">
-            <a href="./contact.html" class="btn btn--on-dark">Get in Touch</a>
-            <a href="https://www.linkedin.com/company/105134396/" class="btn btn--outline-dark" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
+          <form id="contact-form" action="#contact" method="POST" novalidate aria-labelledby="contact-form-heading">
+            <div id="form-summary-error" class="form-summary-error" role="alert" hidden></div>
+
+            <div class="hp-field" aria-hidden="true">
+              <label for="website_url">Website</label>
+              <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <fieldset class="topic-fieldset">
+              <legend>Subject</legend>
+              <div class="radio-grid">
+                <div class="radio-option">
+                  <input type="radio" id="topic-investment" name="topic" value="Investment or M&amp;A opportunity" checked>
+                  <label for="topic-investment">Investment / M&amp;A</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-coinvest" name="topic" value="Co-investing">
+                  <label for="topic-coinvest">Co-investing</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-property" name="topic" value="Real estate and premises">
+                  <label for="topic-property">Real estate &amp; premises</label>
+                </div>
+                <div class="radio-option">
+                  <input type="radio" id="topic-other" name="topic" value="General enquiry">
+                  <label for="topic-other">General enquiry</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-name">Full name <span class="req-mark" aria-hidden="true">*</span></label>
+                <input type="text"
+                       id="contact-name"
+                       name="name"
+                       class="form-control"
+                       autocomplete="name"
+                       enterkeyhint="next"
+                       maxlength="120"
+                       required
+                       data-error="contact-name-error">
+                <div id="contact-name-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Please enter your name.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-org">Company / organisation</label>
+                <input type="text"
+                       id="contact-org"
+                       name="organization"
+                       class="form-control"
+                       autocomplete="organization"
+                       enterkeyhint="next"
+                       maxlength="120">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-email">Email <span class="req-mark" aria-hidden="true">*</span></label>
+                <span id="contact-email-hint" class="field-hint">Format: name@company.com</span>
+                <input type="email"
+                       id="contact-email"
+                       name="email"
+                       class="form-control"
+                       autocomplete="email"
+                       autocorrect="off"
+                       autocapitalize="none"
+                       spellcheck="false"
+                       enterkeyhint="next"
+                       required
+                       aria-describedby="contact-email-hint"
+                       data-error="contact-email-error">
+                <div id="contact-email-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Enter a valid email address.
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Telephone</label>
+                <span id="contact-phone-hint" class="field-hint">Optional</span>
+                <input type="tel"
+                       id="contact-phone"
+                       name="phone"
+                       class="form-control"
+                       autocomplete="tel"
+                       enterkeyhint="next"
+                       maxlength="40"
+                       aria-describedby="contact-phone-hint">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span class="req-mark" aria-hidden="true">*</span></label>
+              <span id="contact-message-hint" class="field-hint">At least 10 characters</span>
+              <textarea id="contact-message"
+                        name="message"
+                        class="form-control"
+                        minlength="10"
+                        maxlength="3000"
+                        required
+                        aria-describedby="contact-message-hint"
+                        data-error="contact-message-error"></textarea>
+              <div id="contact-message-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please write at least 10 characters.
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="consent-row">
+                <input type="checkbox" id="contact-consent" name="consent" required data-error="contact-consent-error">
+                <label for="contact-consent">
+                  I agree to the processing of my contact details to respond to this enquiry in
+                  accordance with the <a href="./privacy.html">Privacy Policy</a>.
+                  <span class="req-mark" aria-hidden="true">*</span>
+                </label>
+              </div>
+              <div id="contact-consent-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please confirm consent before continuing.
+              </div>
+            </div>
+
+            <button type="submit" class="btn">Validate &amp; Preview Message</button>
+          </form>
         </div>
       </div>
     </section>
   </main>
+
+  <dialog id="contact-preview-dialog" class="modal-dialog" closedby="any" aria-labelledby="preview-dialog-title">
+    <div class="modal-dialog__head">
+      <h2 id="preview-dialog-title" style="font-size: 1.5rem;">Message Preview</h2>
+      <button type="button" class="modal-dialog__close" data-close-preview aria-label="Close preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-dialog__body">
+      <p>
+        Validation succeeded. No email is sent in preview mode — in production this message will be
+        delivered to <strong>antti@hartmanfortress.fi</strong>.
+      </p>
+      <dl class="preview-dl">
+        <dt>Subject</dt>
+        <dd id="preview-topic"></dd>
+        <dt>Name</dt>
+        <dd id="preview-name"></dd>
+        <dt>Company / organisation</dt>
+        <dd id="preview-org"></dd>
+        <dt>Email</dt>
+        <dd id="preview-email"></dd>
+        <dt>Telephone</dt>
+        <dd id="preview-phone"></dd>
+        <dt>Message</dt>
+        <dd id="preview-message"></dd>
+      </dl>
+    </div>
+    <div class="modal-dialog__foot">
+      <button type="button" class="btn btn--ghost btn--sm" data-reset-form>Clear</button>
+      <button type="button" class="btn btn--sm" data-close-preview>Close</button>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container">
@@ -331,13 +713,13 @@
         </div>
 
         <div>
-          <h2 class="footer-heading">Navigation</h2>
+          <h2 class="footer-heading">Sections</h2>
           <ul class="footer-list">
-            <li><a href="./index.html">Home</a></li>
-            <li><a href="./philosophy.html">Philosophy</a></li>
-            <li><a href="./portfolio.html">Portfolio</a></li>
-            <li><a href="./team.html">Team</a></li>
-            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#philosophy">Company</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
             <li><a href="../index.html" lang="fi" hreflang="fi">Suomeksi</a></li>
           </ul>
         </div>
@@ -350,7 +732,7 @@
             <li>Aurinkolantie 5 A 5, 15560 Nastola, Finland</li>
             <li><a href="tel:+358400738325">+358 400 738 325</a></li>
             <li><a href="mailto:antti@hartmanfortress.fi">antti@hartmanfortress.fi</a></li>
-            <li><a href="https://www.linkedin.com/company/105134396/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.linkedin.com/company/105134396/" target="_blank" rel="noopener">LinkedIn &#8599;</a></li>
           </ul>
         </div>
       </div>
