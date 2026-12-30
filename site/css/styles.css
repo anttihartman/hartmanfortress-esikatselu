@@ -400,19 +400,36 @@ p:last-child {
     }
   }
 
-  .hero__visual img {
-    animation: hero-image-settle 1.25s var(--ease) both;
+  @keyframes hero-rule-draw {
+    from {
+      transform: scaleX(0);
+      opacity: 0;
+    }
+    to {
+      transform: scaleX(1);
+      opacity: 0.92;
+    }
   }
 
-  .hero__copy > * {
-    animation: hero-text-rise 0.75s var(--ease) both;
+  .hero__bg {
+    animation: hero-image-settle 1.35s var(--ease) both;
   }
 
-  .hero__copy > :nth-child(1) { animation-delay: 0.06s; }
-  .hero__copy > :nth-child(2) { animation-delay: 0.14s; }
-  .hero__copy > :nth-child(3) { animation-delay: 0.24s; }
-  .hero__copy > :nth-child(4) { animation-delay: 0.32s; }
-  .hero__copy > :nth-child(5) { animation-delay: 0.4s; }
+  .hero__title {
+    animation: hero-text-rise 0.85s var(--ease) 0.08s both;
+  }
+
+  .hero__rule {
+    animation: hero-rule-draw 0.9s var(--ease) 0.24s both;
+  }
+
+  .hero__subtitle {
+    animation: hero-text-rise 0.85s var(--ease) 0.36s both;
+  }
+
+  .hero__scroll {
+    animation: hero-text-rise 0.85s var(--ease) 0.52s both;
+  }
 
   /* Progressive-enhancement one-shot IntersectionObserver staggered reveals */
   .motion-ready .reveal {
@@ -940,86 +957,136 @@ p:last-child {
 }
 
 /* ==========================================================================
-   FULL-BLEED VISUAL HERO — Bright Unobscured Fortress Photo Visible Immediately
-   On Mobile: Full-bleed edge-to-edge photo ON TOP + crisp headline below, ALL above fold!
-   On Desktop: Full-viewport 46% / 54% architectural split monolith!
+   ICONIC FULL-BLEED STONE WALL HERO
+   - Full-viewport bright monochrome stone wall (no heavy dark curtain)
+   - Centered "Hartman Fortress" + drawing 1px hairline + "Rakentaen kestävää tulevaisuutta"
+   - Subtle localized radial halo ONLY behind the centered typography so the
+     granite stonework and wooden bench remain bright and unobscured
    ========================================================================== */
 .hero {
-  display: grid;
-  grid-template-columns: 1fr;
-  border-block-end: 1px solid var(--line);
-}
-
-.hero__visual {
   position: relative;
-  margin: 0;
-  background-color: var(--bg-stone);
-  overflow: hidden;
+  min-height: clamp(500px, calc(100svh - var(--header-height) - 24px), 860px);
+  display: grid;
+  place-items: center;
+  overflow: clip;
+  background-color: #202225;
+  color-scheme: dark;
   border-block-end: 1px solid var(--line);
 }
 
-.hero__visual img {
-  width: 100%;
-  height: clamp(235px, 38svh, 315px);
-  object-fit: cover;
-  object-position: center 62%;
+.hero__media {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  z-index: 0;
 }
 
-.hero__copy {
-  padding: clamp(1.45rem, 4vw, 2.25rem) 1.25rem clamp(1.85rem, 5vw, 2.75rem);
+.hero__bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+/* Whisper-light localized radial legibility halo behind center text ONLY
+   (leaves outer stonework, trees, bench, and sunlit ground crisp and bright) */
+.hero__halo {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 86% 42% at 50% 42%,
+    rgba(12, 13, 15, 0.42) 0%,
+    rgba(12, 13, 15, 0.18) 54%,
+    rgba(12, 13, 15, 0) 100%
+  );
+}
+
+.hero__overlay {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2.5rem, 860px);
+  margin-inline: auto;
+  text-align: center;
+  padding-block: 2rem clamp(6.5rem, 17svh, 11.5rem);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  align-items: center;
 }
 
-.hero__copy h1 {
-  margin-block-end: 0.55rem;
-}
-
-.hero__tagline {
+.hero__title {
+  margin: 0;
   font-family: var(--font-display);
-  font-style: italic;
-  font-size: clamp(1.16rem, 2.1vw, 1.65rem);
-  color: var(--ink-secondary);
-  margin: 0 0 1.25rem;
-  line-height: 1.3;
+  font-weight: 400;
+  font-size: clamp(2.85rem, 8.2vw, 5.4rem);
+  line-height: 1.04;
+  letter-spacing: 0.015em;
+  color: #ffffff;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.55), 0 1px 4px rgba(0, 0, 0, 0.45);
 }
 
-.hero__summary {
-  display: none;
+.hero__rule {
+  display: block;
+  width: min(290px, 64vw);
+  height: 1.5px;
+  background-color: rgba(255, 255, 255, 0.92);
+  margin-block: clamp(1.2rem, 3svh, 1.85rem);
+  transform-origin: center;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero__subtitle {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: clamp(1.32rem, 3.6vw, 2.05rem);
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.6), 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero__scroll {
+  position: absolute;
+  inset-inline: 0;
+  bottom: clamp(1.25rem, 3.2svh, 2.25rem);
+  width: fit-content;
+  margin-inline: auto;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.55rem 1.2rem;
+  background: rgba(14, 16, 18, 0.58);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 200ms var(--ease), border-color 200ms var(--ease);
+}
+
+.hero__scroll:hover {
+  background: rgba(14, 16, 18, 0.82);
+  border-color: rgba(255, 255, 255, 0.75);
+  color: #ffffff;
+  opacity: 1;
 }
 
 @media (min-width: 960px) {
-  .hero {
-    grid-template-columns: 46% 54%;
-    min-height: min(760px, calc(100svh - var(--header-height) - 26px));
+  .hero__bg {
+    object-position: center 62%;
   }
 
-  .hero__visual {
-    order: 2;
-    border-block-end: 0;
-    border-inline-start: 1px solid var(--line);
-  }
-
-  .hero__visual img {
-    height: 100%;
-    object-position: center 58%;
-  }
-
-  .hero__copy {
-    order: 1;
-    padding: clamp(3rem, 5vw, 4.5rem) clamp(2.5rem, 5vw, 4.5rem) clamp(3rem, 5vw, 4.5rem) max(1.5rem, calc((100vw - var(--container-max)) / 2));
-  }
-
-  .hero__tagline {
-    margin-block-end: 1.5rem;
-  }
-
-  .hero__summary {
-    display: block;
-    max-width: 44ch;
-    margin-block-end: 2.15rem;
-    font-size: 0.98rem;
+  .hero__overlay {
+    padding-block: 2rem clamp(7rem, 15svh, 11rem);
   }
 }
 
