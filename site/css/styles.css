@@ -962,7 +962,7 @@ p:last-child {
   width: 100%;
   height: clamp(235px, 38svh, 315px);
   object-fit: cover;
-  object-position: 62% 34%;
+  object-position: center 62%;
 }
 
 .hero__copy {
@@ -1003,7 +1003,7 @@ p:last-child {
 
   .hero__visual img {
     height: 100%;
-    object-position: 58% 42%;
+    object-position: center 58%;
   }
 
   .hero__copy {
@@ -1058,6 +1058,7 @@ p:last-child {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: 60% 42%;
 }
 
 .story-figure figcaption {
