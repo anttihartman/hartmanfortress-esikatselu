@@ -1,12 +1,16 @@
 /* ==========================================================================
-   Hartman Fortress Oy — Käyttöliittymätoiminnot (natiivi JS, ei riippuvuuksia)
+   Hartman Fortress Oy — Käyttöliittymä ja hillitty liikekieli (natiivi JS)
    - Saavutettava mobiilivalikko (<dialog> + pyyhkäisy / scroll-snap + vararatkaisut)
-   - Yksisivuisen ankkurinavigaation aktiivisen osion seuranta (IntersectionObserver)
-   - Sijoituskohteiden kategoriasuodatus (aria-pressed + live-ilmoitus)
-   - <dialog closedby="any"> -tuki vanhemmille selaimille
+   - Yksisivuisen ankkurinavigaation aktiivisen osion seuranta
+   - Porrastetut arkkitehtoniset paljastukset (IntersectionObserver)
+   - Vierityksen edistymishiusviiva & parallaksivararatkaisu selaimille ilman
+     natiivia CSS scroll-timeline / view-timeline -tukea
+   - Sijoituskohteiden kategoriasuodatus sulavalla siirtymällä
    ========================================================================== */
 
 (() => {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   /* ------------------------------------------------------------------------
      1. Mobile Navigation Drawer (<dialog> + scroll-snap + fallbacks)
      ------------------------------------------------------------------------ */
@@ -125,7 +129,94 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Single-Page Anchor Scroll-Spy (subtle active underline in nav)
+     2. Architectural Staggered Reveals (IntersectionObserver — progressive)
+     ------------------------------------------------------------------------ */
+  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('motion-ready');
+
+    const revealNodes = [...document.querySelectorAll('.reveal, .photo-reveal')];
+
+    // Stagger sibling items subtly inside grids (team portraits, portfolio cells)
+    document.querySelectorAll('.team-gallery .person, .portfolio-ledger .holding').forEach((node, idx) => {
+      const colDelay = (idx % 3) * 85;
+      node.style.setProperty('--reveal-delay', `${colDelay}ms`);
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0.08 }
+    );
+
+    revealNodes.forEach((node) => {
+      const rect = node.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.94) {
+        node.classList.add('is-visible');
+      } else {
+        revealObserver.observe(node);
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     3. Reading-Progress Hairline & Parallax Fallback (only if CSS Scroll-Driven
+        Animations are unsupported, while respecting prefers-reduced-motion)
+     ------------------------------------------------------------------------ */
+  if (!prefersReducedMotion) {
+    const progressEl = document.querySelector('.scroll-progress');
+    const needsProgressFallback = progressEl && !CSS.supports('animation-timeline: scroll()');
+    const parallaxFrames = [...document.querySelectorAll('.parallax-frame')];
+    const needsParallaxFallback =
+      parallaxFrames.length > 0 &&
+      !CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+
+    if (needsProgressFallback || needsParallaxFallback) {
+      let ticking = false;
+
+      const updateScrollVisuals = () => {
+        ticking = false;
+        const vh = window.innerHeight || 1;
+
+        if (needsProgressFallback) {
+          const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
+          const pct = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+          progressEl.style.setProperty('--scroll-progress', pct.toFixed(4));
+        }
+
+        if (needsParallaxFallback) {
+          parallaxFrames.forEach((frame) => {
+            const img = frame.querySelector('.parallax-img');
+            if (!img) return;
+            const rect = frame.getBoundingClientRect();
+            if (rect.bottom < 0 || rect.top > vh) return;
+            const ratio = (vh - rect.top) / (vh + rect.height);
+            const offsetPx = (ratio - 0.5) * 28;
+            img.style.setProperty('--parallax-y', `${offsetPx.toFixed(1)}px`);
+          });
+        }
+      };
+
+      const onScroll = () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateScrollVisuals);
+        }
+      };
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      updateScrollVisuals();
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     4. Single-Page Anchor Scroll-Spy (active underline in nav)
      ------------------------------------------------------------------------ */
   const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
   if (navLinks.length > 0) {
@@ -160,7 +251,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Portfolio Category Filtering
+     5. Portfolio Category Filtering (with smooth entrance)
      ------------------------------------------------------------------------ */
   const filterGroup = document.querySelector('[data-portfolio-filters]');
   const portfolioGrid = document.querySelector('[data-portfolio-grid]');
@@ -170,18 +261,26 @@
     const buttons = [...filterGroup.querySelectorAll('[data-filter]')];
     const items = [...portfolioGrid.querySelectorAll('[data-category]')];
     const ctaCell = portfolioGrid.querySelector('.holding--cta');
-    const isEnglish = document.documentElement.lang.toLowerCase().startsWith('en');
 
     function applyFilter(category) {
       let visibleCount = 0;
       items.forEach((item) => {
         const match = category === 'all' || item.dataset.category === category;
         item.hidden = !match;
-        if (match) visibleCount += 1;
+        if (match) {
+          visibleCount += 1;
+          item.classList.add('is-visible');
+          if (!prefersReducedMotion) {
+            item.classList.remove('is-filtered-in');
+            void item.offsetWidth;
+            item.classList.add('is-filtered-in');
+          }
+        }
       });
 
       if (ctaCell) {
         ctaCell.classList.toggle('holding--span', visibleCount % 2 === 0);
+        ctaCell.classList.add('is-visible');
       }
 
       buttons.forEach((btn) => {
@@ -189,41 +288,12 @@
       });
 
       if (filterStatus) {
-        filterStatus.textContent = isEnglish
-          ? `${visibleCount} / ${items.length}`
-          : `${visibleCount} / ${items.length}`;
+        filterStatus.textContent = `${visibleCount} / ${items.length}`;
       }
     }
 
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
-    });
-  }
-
-  /* ------------------------------------------------------------------------
-     4. Light-dismiss fallback for <dialog closedby="any">
-     ------------------------------------------------------------------------ */
-  if (!('closedBy' in HTMLDialogElement.prototype)) {
-    const isOutside = (event, dialog) => {
-      const r = dialog.getBoundingClientRect();
-      return (
-        event.clientX < r.left ||
-        event.clientX > r.right ||
-        event.clientY < r.top ||
-        event.clientY > r.bottom
-      );
-    };
-
-    document.querySelectorAll('dialog[closedby="any"]').forEach((dialog) => {
-      let pressedOutside = false;
-      dialog.addEventListener('pointerdown', (e) => {
-        pressedOutside = isOutside(e, dialog);
-      });
-      dialog.addEventListener('pointerup', (e) => {
-        if (pressedOutside && isOutside(e, dialog)) {
-          dialog.close();
-        }
-      });
     });
   }
 })();
